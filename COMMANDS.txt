@@ -1,0 +1,8 @@
+git init- инициализация нового репозитория
+@git add- добавление файлов в staging area >> COMMANDS.txt
+echo git add- добавление файлов в staging area >> COMMANDS.txt
+echo @git add- добавление файлов в staging area
+git commit-создание коммита с изменениями
+git status-проверка состояния репозитория
+git log-просмотр истории коммитов
+git branch-управление ветками
